@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | NERANJANAA G | **Reg. No.:** | 26018603 |
+| **Name:** | vishva s | **Reg. No.:** | 26007418 |
 |---|---|---|---|
 | **Date:** | 04-12-2026 | **Batch / Section:** | 26ODJ102 |
 
