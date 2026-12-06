@@ -47,7 +47,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="1600" height="834" alt="expppp 5 1st diaddddd" src="https://github.com/user-attachments/assets/389cd250-47ec-4299-bf69-b8493deeb884" />
+<img width="1200" height="701" alt="exp3 " src="https://github.com/user-attachments/assets/dee9b560-1739-401c-8b9f-ac21d3fa4c98" />
+
 
 
 
@@ -69,7 +70,8 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-<img width="1600" height="962" alt="exppp 5 2" src="https://github.com/user-attachments/assets/a909e700-4777-4025-be63-08cb18c68c0e" />
+<img width="1280" height="720" alt="exppppppppppp 3 2" src="https://github.com/user-attachments/assets/2aa5228e-1876-4558-b942-d390bc4bd05d" />
+
 
 
 
@@ -93,7 +95,8 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-<img width="1600" height="1364" alt="exppp 5 3rd" src="https://github.com/user-attachments/assets/0e717b6a-06c8-4e81-ba67-af3b2b3a5b89" />
+<img width="1017" height="442" alt="WhatsApp Image 2026-12-06 at 9 39 26 PM" src="https://github.com/user-attachments/assets/bea0c71c-f6d4-452b-b5fd-03f102c55070" />
+
 
 
 
@@ -103,7 +106,8 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 ### B. Cross connection – simulation
 
 
-<img width="1600" height="1364" alt="exppp 5 3rd" src="https://github.com/user-attachments/assets/fcf5570c-eab5-44e5-bc36-e4838a53b858" />
+<img width="758" height="482" alt="WhatsApp Image 2026-12-06 at 9 39 58 PM" src="https://github.com/user-attachments/assets/bc4402c1-0ddf-4ec7-939e-937bcb9f90e3" />
+
 
 
 
